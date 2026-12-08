@@ -1,6 +1,6 @@
 """Sarcina 2 - cod de testare, separat de definitia clasei."""
 
-from numar_complex import NumarComplex
+from paradigma.oop import NumarComplex
 
 
 def main():
